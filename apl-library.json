@@ -1,20 +1,20 @@
 {
-  "name": "py2neo_history",
-  "package": "py2neo-history",
-  "version": "1.0.0",
-  "title": "مكتبة py2neo_history — مكتبة py2neo للغة APL للغة APL",
-  "description": "مكتبة py2neo للغة APL. كلمات عربية للغة APL تلف حزمة py2neo.",
-  "entry": "py2neo_history_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "py2neo-history"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "py2neo_history"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-py2neo_history"
+ "name": "py2neo_history",
+ "package": "py2neo-history",
+ "version": "1.0.0",
+ "title": "مكتبة py2neo_history للغة APL",
+ "description": "مكتبة py2neo للغة APL. كلمات عربية للغة APL تلف حزمة py2neo.",
+ "entry": "py2neo_history_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "py2neo-history"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "py2neo_history"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-py2neo_history"
 }
